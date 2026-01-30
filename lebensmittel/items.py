@@ -8,7 +8,6 @@ class ArticleItem(scrapy.Item):
     title = scrapy.Field()
     publication_date = scrapy.Field()
     abstract = scrapy.Field()
-    fullcontext = scrapy.Field()
     url = scrapy.Field()
     document_id=scrapy.Field()
     fulltext=scrapy.Field()
